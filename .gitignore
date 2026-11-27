@@ -1,0 +1,7 @@
+.idea
+
+# Cargo build output in any lesson or project
+target/
+
+# macOS Finder metadata
+.DS_Store
